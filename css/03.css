@@ -8,7 +8,7 @@
     text-transform: uppercase;
 }
 .texto.mayusculas{
-    font-size: 10rem;
+    font-size: clamp(3rem, 10vw, 10rem);
 }
 .texto.azul{
     text-align: right;
