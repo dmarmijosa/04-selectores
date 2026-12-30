@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Selectores CSS</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,21 +10,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/style.css">
-    <!-- <link rel="stylesheet" href="css/01.css"> -->
-    <!-- <link rel="stylesheet" href="css/02.css"> -->
-    <!-- <link rel="stylesheet" href="css/03.css"> -->
-    <!-- <link rel="stylesheet" href="css/04.css"> -->
-    <!-- <link rel="stylesheet" href="css/05.css"> -->
-    <!-- <link rel="stylesheet" href="css/06.css"> -->
-    <!-- <link rel="stylesheet" href="css/07.css"> -->
-    <!-- <link rel="stylesheet" href="css/08.css"> -->
-    <!-- <link rel="stylesheet" href="css/09.css"> -->
-    <!-- <link rel="stylesheet" href="css/10.css"> -->
-    <!-- <link rel="stylesheet" href="css/11.css"> -->
-    <!-- <link rel="stylesheet" href="css/12.css"> -->
-    <!-- <link rel="stylesheet" href="css/13.css"> -->
-    <!-- <link rel="stylesheet" href="css/14.css"> -->
-    <link rel="stylesheet" href="css/15.css">
+    <link id="hoja-ejercicio" rel="stylesheet" href="css/15.css">
+    <script src="js/ejercicios.js" defer></script>
 
 </head>
 
@@ -35,9 +21,32 @@
         <h1>CSS La Guía Completa - Flexbox, CSS Grid, SASS +20 proyectos</h1>
     </div>
 
-    <div class="contenedor">
+    <main class="contenedor">
+        <div class="controles-ejercicio">
+            <label for="selector-ejercicio">Hoja CSS activa</label>
+            <select id="selector-ejercicio" disabled>
+                <option value="01">1.- Selector de Etiqueta</option>
+                <option value="02">2.- Selector de Clase</option>
+                <option value="03">3.- Selector de 2 Clases</option>
+                <option value="04">4.- Selector de Clases Anidadas</option>
+                <option value="05">5.- Selector de ID</option>
+                <option value="06">6.- Selector de Etiqueta y Clase</option>
+                <option value="07">7.- 2 Elementos</option>
+                <option value="08">8.- Primer Nivel de Hijos</option>
+                <option value="09">9.- Primer Elemento Después</option>
+                <option value="10">10.- Atributo</option>
+                <option value="11">11.- Primer Hijo de una lista</option>
+                <option value="12">12.- último Hijo de una lista</option>
+                <option value="13">13.- Elemento en Especifico</option>
+                <option value="14">14.- Seleccionar todos los elementos excepto uno o unos</option>
+                <option value="15" selected>15.- Primer Letra y Linea</option>
+            </select>
+            <a id="enlace-ejercicio" href="#ejercicio-15">Ir al ejercicio seleccionado</a>
+            <span id="estado-ejercicio" role="status">Mostrando css/15.css</span>
+            <noscript>Sin JavaScript, edita la hoja activa en index.html.</noscript>
+        </div>
 
-        <h2>1.- Selector de Etiqueta</h2>
+        <h2 id="ejercicio-01">1.- Selector de Etiqueta</h2>
 
         <div class="codigo">
             <p>Primer Texto</p>
@@ -46,14 +55,14 @@
         </div>
 
 
-        <h2>2.- Selector de Clase</h2>
+        <h2 id="ejercicio-02">2.- Selector de Clase</h2>
         <div class="codigo">
             <p class="primer-parrafo">Primer Texto</p>
             <p>Segundo Texto</p>
             <p>3er Texto</p>
         </div>
 
-        <h2>3.- Selector de 2 Clases</h2>
+        <h2 id="ejercicio-03">3.- Selector de 2 Clases</h2>
 
         <div class="codigo">
             <p class="texto azul">Primer Texto</p>
@@ -61,7 +70,7 @@
             <p class="texto">3er Texto</p>
         </div>
 
-        <h2>4.- Selector de Clases Anidadas</h2>
+        <h2 id="ejercicio-04">4.- Selector de Clases Anidadas</h2>
 
         <div class="codigo">
             <header class="header">
@@ -70,7 +79,7 @@
             <div class="descripcion">Segunda Descripción</div>
         </div>
 
-        <h2>5.- Selector de ID</h2>
+        <h2 id="ejercicio-05">5.- Selector de ID</h2>
 
         <div class="codigo">
             <p id="encabezado" class="texto">Primer Texto</p>
@@ -79,7 +88,7 @@
         </div>
 
 
-        <h2>6.- Selector de Etiqueta y Clase</h2>
+        <h2 id="ejercicio-06">6.- Selector de Etiqueta y Clase</h2>
 
         <div class="codigo">
             <p class="texto">Primer Texto</p>
@@ -91,7 +100,7 @@
             </div>
         </div>
 
-        <h2>7.- 2 Elementos </h2>
+        <h2 id="ejercicio-07">7.- 2 Elementos </h2>
 
         <div class="codigo">
             <p class="texto">Primer Texto</p>
@@ -103,7 +112,7 @@
             </div>
         </div>
 
-        <h2>8.- Primer Nivel de Hijos </h2>
+        <h2 id="ejercicio-08">8.- Primer Nivel de Hijos </h2>
         <div class="codigo">
             <div class="admin">
                 <div>
@@ -116,7 +125,7 @@
         </div>
 
 
-        <h2>9.- Primer Elemento Después</h2>
+        <h2 id="ejercicio-09">9.- Primer Elemento Después</h2>
 
         <div class="codigo">
             <div class="admin">
@@ -128,18 +137,19 @@
         </div>
 
 
-        <h2>10.- Atributo </h2>
+        <h2 id="ejercicio-10">10.- Atributo </h2>
         <div class="codigo">
             <nav>
                 <a href="http://www.google.com">Google</a>
-                <a href="tienda.html">Tienda</a>
+                <a href="#ejercicio-10">Tienda (enlace de ejemplo)</a>
             </nav>
 
+            <label for="telefono">Teléfono de ejemplo</label>
             <input type="tel" id="telefono" value="1212" />
         </div>
 
 
-        <h2>11.- Primer Hijo de una lista</h2>
+        <h2 id="ejercicio-11">11.- Primer Hijo de una lista</h2>
 
         <div class="codigo">
             <p>Lista de Compras</p>
@@ -152,7 +162,7 @@
             </ul>
         </div>
 
-        <h2>12.- último Hijo de una lista </h2>
+        <h2 id="ejercicio-12">12.- último Hijo de una lista </h2>
         <div class="codigo">
             <p>Lista de Compras</p>
             <ul>
@@ -166,7 +176,7 @@
 
 
 
-        <h2>13.- Elemento en Especifico </h2>
+        <h2 id="ejercicio-13">13.- Elemento en Especifico </h2>
         <div class="codigo">
             <p>Lista de Compras</p>
             <ul>
@@ -178,7 +188,7 @@
             </ul>
         </div>
 
-        <h2>14.- Seleccionar todos los elementos excepto uno o unos </h2>
+        <h2 id="ejercicio-14">14.- Seleccionar todos los elementos excepto uno o unos </h2>
         <div class="codigo">
             <div class="elementos">
                 <p class="texto">Texto 1</p>
@@ -188,7 +198,7 @@
             </div>
         </div>
 
-        <h2>15.- Primer Letra y Linea</h2>
+        <h2 id="ejercicio-15">15.- Primer Letra y Linea</h2>
         <div class="codigo">
             <p class="primer-letra"> Primer parrafo de una noticia</p>
             <p class="primer-letra"> Primer parrafo de una noticia</p>
@@ -198,7 +208,7 @@
                 eligendi beatae asperiores quam maiores!</p>
         </div>
 
-    </div>
+    </main>
 
 </body>
 
